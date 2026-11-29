@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-29",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "P"
+      },
+      null,
+      {
+        "fixed": "T"
+      }
+    ],
+    [
+      {
+        "fixed": "O"
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "N"
+      }
+    ],
+    [
+      {
+        "fixed": "B"
+      },
+      {
+        "fixed": "O"
+      },
+      {
+        "fixed": "I"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      {
+        "fixed": "R"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "S"
+      },
+      null,
+      null,
+      {
+        "fixed": "T"
+      },
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#SEPYT",
+    "ORNATE",
+    "OUTRAN",
+    "BOILED",
+    "ACTORS",
+    "TSYRT#"
+  ]
+}
