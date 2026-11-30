@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-30",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "H"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "S"
+      },
+      null,
+      {
+        "fixed": "U"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "D"
+      },
+      {
+        "fixed": "O"
+      },
+      null,
+      {
+        "fixed": "B"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "G"
+      },
+      null,
+      null,
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "O"
+      },
+      null,
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "D"
+      }
+    ],
+    [
+      {
+        "blocked": true
+      },
+      null,
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "T"
+      },
+      null
+    ]
+  ],
+  "solution": [
+    "RETCH#",
+    "ISSUES",
+    "DOUBLE",
+    "ERGIME",
+    "ROUTED",
+    "#MASTS"
+  ]
+}
