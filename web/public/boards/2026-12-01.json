@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-01",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      null,
+      {
+        "fixed": "L"
+      },
+      null,
+      {
+        "fixed": "N"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "M"
+      },
+      null,
+      {
+        "fixed": "R"
+      }
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "P"
+      },
+      {
+        "fixed": "L"
+      },
+      {
+        "fixed": "A"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "D"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      null,
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      {
+        "fixed": "S"
+      },
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#CLING",
+    "NIAMER",
+    "ENIPLA",
+    "SDRAOB",
+    "TEERTS",
+    "SRATS#"
+  ]
+}
