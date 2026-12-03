@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-02",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "S"
+      },
+      null,
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "C"
+      },
+      {
+        "fixed": "K"
+      }
+    ],
+    [
+      {
+        "fixed": "Y"
+      },
+      {
+        "fixed": "L"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "M"
+      },
+      {
+        "fixed": "P"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "F"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "U"
+      },
+      {
+        "fixed": "L"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "P"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#SLICK",
+    "YLEMAN",
+    "TEMPLE",
+    "FEMALE",
+    "OVULES",
+    "LEPER#"
+  ]
+}
