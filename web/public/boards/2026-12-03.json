@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-03",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "V"
+      },
+      null,
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "N"
+      },
+      null,
+      null
+    ],
+    [
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "T"
+      },
+      null,
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      {
+        "fixed": "B"
+      },
+      null,
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      {
+        "fixed": "X"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "R"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "S"
+      },
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#VEERS",
+    "SESNET",
+    "METALS",
+    "ARABLE",
+    "XETREV",
+    "EDEUS#"
+  ]
+}
