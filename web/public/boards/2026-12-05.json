@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-05",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "C"
+      },
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "U"
+      },
+      null,
+      {
+        "fixed": "T"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "P"
+      },
+      {
+        "fixed": "P"
+      },
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null,
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "R"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "H"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "P"
+      },
+      null,
+      {
+        "fixed": "K"
+      },
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "Y"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#CRUST",
+    "FRAPPE",
+    "LITTLE",
+    "ESRAEH",
+    "SPOKES",
+    "HYMEN#"
+  ]
+}
