@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-06",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      {
+        "fixed": "A"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      {
+        "fixed": "H"
+      },
+      {
+        "fixed": "O"
+      },
+      {
+        "fixed": "M"
+      },
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "G"
+      },
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "fixed": "M"
+      },
+      null,
+      {
+        "fixed": "R"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "E"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "A"
+      }
+    ]
+  ],
+  "solution": [
+    "ATROA#",
+    "SRETNE",
+    "HOMAGE",
+    "ETOMER",
+    "SEVORG",
+    "#RETSA"
+  ]
+}
