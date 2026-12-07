@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-07",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "D"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      {
+        "fixed": "H"
+      },
+      null,
+      null,
+      {
+        "fixed": "D"
+      },
+      null,
+      {
+        "fixed": "R"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "P"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "fixed": "C"
+      },
+      null,
+      null
+    ],
+    [
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "U"
+      },
+      {
+        "fixed": "T"
+      }
+    ],
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "K"
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      {
+        "fixed": "S"
+      }
+    ]
+  ],
+  "solution": [
+    "TREED#",
+    "HERDER",
+    "OPIATE",
+    "REHCTE",
+    "NEERUT",
+    "#KRAPS"
+  ]
+}
