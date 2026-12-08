@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-08",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      null,
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "A"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "G"
+      },
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "E"
+      },
+      null
+    ],
+    [
+      null,
+      {
+        "fixed": "C"
+      },
+      null,
+      null,
+      {
+        "fixed": "N"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "R"
+      },
+      null,
+      {
+        "fixed": "L"
+      },
+      null,
+      null,
+      {
+        "fixed": "D"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "B"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#ETTAM",
+    "SPHERE",
+    "SIGNET",
+    "ECITNE",
+    "RELOAD",
+    "CRABS#"
+  ]
+}
