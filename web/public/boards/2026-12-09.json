@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-09",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      null,
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "M"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "D"
+      },
+      null,
+      {
+        "fixed": "M"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "I"
+      },
+      null,
+      {
+        "fixed": "A"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      {
+        "fixed": "A"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "P"
+      },
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "O"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "W"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      {
+        "fixed": "S"
+      }
+    ]
+  ],
+  "solution": [
+    "YSSEM#",
+    "NREDOM",
+    "NESIRA",
+    "EVITAN",
+    "PAROLE",
+    "#WIRES"
+  ]
+}
