@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-10",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      null,
+      {
+        "fixed": "T"
+      },
+      null,
+      null,
+      {
+        "fixed": "R"
+      }
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "P"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "M"
+      }
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "P"
+      },
+      null,
+      {
+        "fixed": "O"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "M"
+      },
+      null,
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      {
+        "fixed": "D"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#STNER",
+    "SAREPO",
+    "ETATUM",
+    "TIPTOP",
+    "ARMORS",
+    "DEIRT#"
+  ]
+}
