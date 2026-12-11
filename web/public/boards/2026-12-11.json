@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-11",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "fixed": "N"
+      },
+      null,
+      null,
+      {
+        "fixed": "D"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "C"
+      },
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "T"
+      }
+    ],
+    [
+      {
+        "fixed": "V"
+      },
+      {
+        "fixed": "I"
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "P"
+      },
+      {
+        "fixed": "X"
+      },
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "G"
+      },
+      null,
+      {
+        "fixed": "U"
+      },
+      {
+        "fixed": "E"
+      },
+      null
+    ]
+  ],
+  "solution": [
+    "NERDS#",
+    "EVENTS",
+    "RECAST",
+    "VIOLIN",
+    "ERIPXE",
+    "#GLUED"
+  ]
+}
