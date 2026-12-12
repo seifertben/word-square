@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-12",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      null,
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "D"
+      }
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "E"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "A"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      {
+        "fixed": "N"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "A"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "T"
+      },
+      null,
+      null,
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#KNIRD",
+    "EARNER",
+    "TRESSA",
+    "HAVING",
+    "ETADES",
+    "RETED#"
+  ]
+}
