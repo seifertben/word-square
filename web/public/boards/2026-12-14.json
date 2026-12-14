@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-14",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "C"
+      },
+      {
+        "fixed": "U"
+      },
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "L"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "H"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "T"
+      }
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "A"
+      },
+      null,
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      {
+        "fixed": "D"
+      },
+      {
+        "fixed": "I"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "G"
+      },
+      null,
+      null,
+      {
+        "fixed": "R"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "O"
+      },
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#CURLS",
+    "THREAT",
+    "EAGLES",
+    "SRELDI",
+    "EGNIRF",
+    "RETTO#"
+  ]
+}
