@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-15",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "A"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "R"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "Y"
+      }
+    ],
+    [
+      {
+        "fixed": "K"
+      },
+      null,
+      null,
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "R"
+      }
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "V"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "D"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "E"
+      },
+      null,
+      null,
+      {
+        "fixed": "S"
+      },
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#ATTAR",
+    "CRINGE",
+    "ARTERY",
+    "KILTER",
+    "EVENED",
+    "DEDIS#"
+  ]
+}
