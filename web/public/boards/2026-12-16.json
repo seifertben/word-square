@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-16",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "fixed": "C"
+      },
+      {
+        "fixed": "O"
+      },
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "blocked": true
+      }
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "D"
+      },
+      {
+        "fixed": "I"
+      },
+      null,
+      {
+        "fixed": "T"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "fixed": "M"
+      },
+      null,
+      {
+        "fixed": "N"
+      }
+    ],
+    [
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "M"
+      },
+      {
+        "fixed": "B"
+      },
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      null,
+      null,
+      {
+        "fixed": "U"
+      },
+      {
+        "fixed": "N"
+      },
+      null
+    ],
+    [
+      {
+        "blocked": true
+      },
+      null,
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "A"
+      }
+    ]
+  ],
+  "solution": [
+    "COATS#",
+    "ADDICT",
+    "SDAMON",
+    "TIMBRE",
+    "STRUNG",
+    "#YASSA"
+  ]
+}
