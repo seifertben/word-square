@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-17",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      null,
+      null,
+      null,
+      {
+        "fixed": "D"
+      },
+      null,
+      {
+        "blocked": true
+      }
+    ],
+    [
+      {
+        "fixed": "H"
+      },
+      {
+        "fixed": "C"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "C"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "C"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "M"
+      },
+      {
+        "fixed": "O"
+      },
+      null,
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "C"
+      }
+    ],
+    [
+      {
+        "fixed": "P"
+      },
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "D"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "F"
+      }
+    ]
+  ],
+  "solution": [
+    "CARDS#",
+    "HCEEPS",
+    "ICICLE",
+    "MOSAIC",
+    "PRANCE",
+    "#DETEF"
+  ]
+}
