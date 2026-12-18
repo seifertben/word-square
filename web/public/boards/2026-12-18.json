@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-18",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "N"
+      },
+      null,
+      {
+        "fixed": "O"
+      },
+      {
+        "fixed": "B"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "I"
+      },
+      null,
+      {
+        "fixed": "G"
+      },
+      {
+        "fixed": "E"
+      },
+      null
+    ],
+    [
+      null,
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "B"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "T"
+      }
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+        "fixed": "O"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "E"
+      },
+      null,
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "R"
+      }
+    ],
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "D"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "E"
+      }
+    ]
+  ],
+  "solution": [
+    "ENROB#",
+    "SIEGES",
+    "TABLET",
+    "ETAIPO",
+    "RETNER",
+    "#DEGDE"
+  ]
+}
