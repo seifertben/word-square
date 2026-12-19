@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-19",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      null,
+      {
+        "fixed": "H"
+      },
+      null,
+      null,
+      {
+        "fixed": "S"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      {
+        "fixed": "H"
+      },
+      {
+        "fixed": "C"
+      },
+      null,
+      {
+        "fixed": "I"
+      },
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "E"
+      },
+      null
+    ],
+    [
+      null,
+      {
+        "fixed": "A"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "R"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "E"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "A"
+      }
+    ],
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "S"
+      },
+      null,
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "Y"
+      }
+    ]
+  ],
+  "solution": [
+    "SHEDS#",
+    "HCTIWS",
+    "ARISEN",
+    "LANCER",
+    "EEGOPA",
+    "#SISSY"
+  ]
+}
