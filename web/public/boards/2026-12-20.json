@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-20",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "L"
+      },
+      {
+        "fixed": "L"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "K"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "M"
+      },
+      null
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "O"
+      },
+      {
+        "fixed": "P"
+      },
+      null,
+      {
+        "fixed": "O"
+      }
+    ],
+    [
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      {
+        "fixed": "R"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "O"
+      },
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "C"
+      },
+      null,
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#SLLIK",
+    "TELEMO",
+    "ESOPPO",
+    "RORROH",
+    "SONARS",
+    "ELECT#"
+  ]
+}
