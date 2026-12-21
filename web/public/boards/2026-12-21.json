@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-21",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "B"
+      },
+      {
+        "fixed": "O"
+      },
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "G"
+      }
+    ],
+    [
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "N"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      {
+        "fixed": "R"
+      },
+      null
+    ],
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "D"
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      {
+        "fixed": "G"
+      },
+      null
+    ]
+  ],
+  "solution": [
+    "RACES#",
+    "EBORTS",
+    "TOTING",
+    "RATTAN",
+    "YRENRO",
+    "#DREGS"
+  ]
+}
