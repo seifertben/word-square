@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-22",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      null,
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "N"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "D"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "C"
+      },
+      {
+        "fixed": "O"
+      }
+    ],
+    [
+      {
+        "fixed": "P"
+      },
+      null,
+      null,
+      {
+        "fixed": "N"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "L"
+      },
+      {
+        "fixed": "G"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "S"
+      },
+      null,
+      {
+        "fixed": "I"
+      },
+      null,
+      null
+    ]
+  ],
+  "solution": [
+    "EATEN#",
+    "EDIRED",
+    "ROCOCO",
+    "PRINTS",
+    "SELGAE",
+    "#SEIRD"
+  ]
+}
