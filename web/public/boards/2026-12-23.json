@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-23",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "N"
+      },
+      null,
+      {
+        "fixed": "U"
+      },
+      null
+    ],
+    [
+      null,
+      {
+        "fixed": "N"
+      },
+      null,
+      {
+        "fixed": "O"
+      },
+      {
+        "fixed": "R"
+      },
+      null
+    ],
+    [
+      null,
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "U"
+      },
+      null,
+      {
+        "fixed": "I"
+      }
+    ],
+    [
+      {
+        "fixed": "D"
+      },
+      null,
+      null,
+      null,
+      null,
+      {
+        "fixed": "D"
+      }
+    ],
+    [
+      {
+        "fixed": "Y"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#REAPS",
+    "RENRUT",
+    "ENCORE",
+    "ANAUGI",
+    "DISSED",
+    "YDEES#"
+  ]
+}
