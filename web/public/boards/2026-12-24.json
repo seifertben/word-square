@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-24",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "D"
+      }
+    ],
+    [
+      {
+        "fixed": "G"
+      },
+      null,
+      null,
+      {
+        "fixed": "E"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "R"
+      },
+      null,
+      {
+        "fixed": "D"
+      },
+      null,
+      {
+        "fixed": "I"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "P"
+      },
+      null,
+      null,
+      {
+        "fixed": "C"
+      },
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "M"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "T"
+      },
+      null
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "K"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#ERRED",
+    "GREEDY",
+    "REDNIK",
+    "APIECE",
+    "SMAETS",
+    "PARKS#"
+  ]
+}
