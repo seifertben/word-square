@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-25",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "fixed": "M"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "C"
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      {
+        "fixed": "N"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "P"
+      }
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "L"
+      },
+      null
+    ],
+    [
+      {
+        "fixed": "Y"
+      },
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "C"
+      }
+    ],
+    [
+      {
+        "blocked": true
+      },
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "S"
+      },
+      null
+    ]
+  ],
+  "solution": [
+    "MEETS#",
+    "ECRACS",
+    "ANITAP",
+    "TITTLE",
+    "YRELEC",
+    "#PRESS"
+  ]
+}
