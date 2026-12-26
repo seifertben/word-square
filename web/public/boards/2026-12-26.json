@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-26",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      null,
+      {
+        "fixed": "T"
+      },
+      null,
+      null,
+      {
+        "fixed": "C"
+      }
+    ],
+    [
+      {
+        "fixed": "V"
+      },
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "L"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "Y"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      {
+        "fixed": "U"
+      },
+      {
+        "fixed": "N"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "T"
+      }
+    ],
+    [
+      {
+        "fixed": "L"
+      },
+      {
+        "fixed": "U"
+      },
+      null,
+      {
+        "fixed": "G"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "S"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#ETARC",
+    "VALLEY",
+    "ADULTS",
+    "UNSEAT",
+    "LUNGES",
+    "TSIEH#"
+  ]
+}
