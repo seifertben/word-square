@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-27",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "fixed": "W"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "D"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "T"
+      },
+      null,
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "R"
+      },
+      null,
+      null
+    ],
+    [
+      null,
+      {
+        "fixed": "O"
+      },
+      null,
+      null,
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      null
+    ],
+    [
+      {
+        "blocked": true
+      },
+      null,
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "P"
+      },
+      {
+        "fixed": "S"
+      }
+    ]
+  ],
+  "solution": [
+    "WEEDS#",
+    "ALTERS",
+    "SPARED",
+    "POLITE",
+    "SEEVEL",
+    "#PREPS"
+  ]
+}
