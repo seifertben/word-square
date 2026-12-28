@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-28",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "P"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "L"
+      },
+      {
+        "blocked": true
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "O"
+      },
+      null,
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "U"
+      },
+      {
+        "fixed": "D"
+      },
+      null,
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "Y"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "fixed": "L"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "T"
+      },
+      null,
+      {
+        "fixed": "N"
+      },
+      null,
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "L"
+      }
+    ],
+    [
+      {
+        "blocked": true
+      },
+      null,
+      null,
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "L"
+      },
+      null
+    ]
+  ],
+  "solution": [
+    "SPIEL#",
+    "DRONES",
+    "NUDITY",
+    "ENILNO",
+    "TENNIL",
+    "#DEILP"
+  ]
+}
