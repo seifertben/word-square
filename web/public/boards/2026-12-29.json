@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-29",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "fixed": "R"
+      },
+      null,
+      {
+        "fixed": "D"
+      },
+      null,
+      null,
+      {
+        "blocked": true
+      }
+    ],
+    [
+      {
+        "fixed": "O"
+      },
+      {
+        "fixed": "N"
+      },
+      null,
+      null,
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "O"
+      },
+      null,
+      {
+        "fixed": "M"
+      },
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      {
+        "fixed": "I"
+      },
+      null,
+      {
+        "fixed": "R"
+      }
+    ],
+    [
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "G"
+      },
+      null,
+      {
+        "fixed": "N"
+      },
+      null,
+      {
+        "fixed": "A"
+      }
+    ],
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "D"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "S"
+      }
+    ]
+  ],
+  "solution": [
+    "REDDU#",
+    "ONIONS",
+    "TROPMI",
+    "CAVIAR",
+    "AGENDA",
+    "#EDGES"
+  ]
+}
