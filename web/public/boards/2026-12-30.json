@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-30",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      null,
+      {
+        "fixed": "V"
+      },
+      null,
+      {
+        "fixed": "R"
+      },
+      null
+    ],
+    [
+      null,
+      {
+        "fixed": "L"
+      },
+      {
+        "fixed": "I"
+      },
+      null,
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "P"
+      },
+      null,
+      null,
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "E"
+      }
+    ],
+    [
+      {
+        "fixed": "U"
+      },
+      {
+        "fixed": "N"
+      },
+      null,
+      null,
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "E"
+      },
+      {
+        "fixed": "L"
+      },
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      null,
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#EVARC",
+    "SLIVER",
+    "PIRATE",
+    "UNITES",
+    "RELAES",
+    "SSERT#"
+  ]
+}
