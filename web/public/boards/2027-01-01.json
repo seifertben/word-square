@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-01",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "T"
+      },
+      {
+        "fixed": "S"
+      }
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      {
+        "fixed": "R"
+      },
+      null
+    ],
+    [
+      null,
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "U"
+      },
+      {
+        "fixed": "A"
+      },
+      null
+    ],
+    [
+      null,
+      {
+        "fixed": "I"
+      },
+      null,
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "A"
+      }
+    ],
+    [
+      {
+        "fixed": "C"
+      },
+      null,
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "N"
+      },
+      null,
+      null
+    ],
+    [
+      {
+        "fixed": "S"
+      },
+      {
+        "fixed": "P"
+      },
+      null,
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "D"
+      },
+      {
+        "blocked": true
+      }
+    ]
+  ],
+  "solution": [
+    "#TNITS",
+    "YSOGRA",
+    "LERUAL",
+    "AICACA",
+    "CRANED",
+    "SPMAD#"
+  ]
+}
