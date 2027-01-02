@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-02",
+  "size": 6,
+  "minWordLength": 5,
+  "grid": [
+    [
+      null,
+      null,
+      null,
+      {
+        "fixed": "U"
+      },
+      null,
+      {
+        "blocked": true
+      }
+    ],
+    [
+      {
+        "fixed": "D"
+      },
+      null,
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "N"
+      },
+      null,
+      {
+        "fixed": "F"
+      }
+    ],
+    [
+      {
+        "fixed": "D"
+      },
+      null,
+      {
+        "fixed": "A"
+      },
+      null,
+      {
+        "fixed": "N"
+      },
+      {
+        "fixed": "O"
+      }
+    ],
+    [
+      {
+        "fixed": "A"
+      },
+      null,
+      null,
+      {
+        "fixed": "I"
+      },
+      null,
+      {
+        "fixed": "A"
+      }
+    ],
+    [
+      null,
+      {
+        "fixed": "I"
+      },
+      {
+        "fixed": "E"
+      },
+      null,
+      {
+        "fixed": "E"
+      },
+      null
+    ],
+    [
+      {
+        "blocked": true
+      },
+      {
+        "fixed": "A"
+      },
+      {
+        "fixed": "V"
+      },
+      null,
+      {
+        "fixed": "R"
+      },
+      {
+        "fixed": "S"
+      }
+    ]
+  ],
+  "solution": [
+    "YHSUM#",
+    "DENNAF",
+    "DRAWNO",
+    "ANGINA",
+    "DIESEL",
+    "#AVERS"
+  ]
+}
